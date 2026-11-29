@@ -122,7 +122,7 @@
 <section>
   <h2>About</h2>
   <p>I am a Lecturer in CSE at BUET, where I teach operating systems and database systems, and an M.Sc. student advised by Sukarna Barua. I received my B.Sc. in CSE from BUET in 2023, graduating 2nd of 129 with a CGPA of 3.98/4.00.</p>
-  <p>I work on systems and hardware for machine learning. My goal is to make large models cheaper to train and serve, and to understand how AI accelerators spend their time and energy. In 2026 I modeled the energy use of ML workloads on AI accelerators. For my M.Sc. thesis I am studying Mixture-of-Experts vision models, to find how the same accuracy can be reached with less compute. I have also built low-power embedded firmware at a startup.</p>
+  <p>I work on systems and hardware for machine learning. My goal is to make large models cheaper to train and serve, and to understand how AI accelerators spend their time and energy. In 2026 I modeled the energy use of ML workloads on AI accelerators. For my M.Sc. thesis I am studying when expert prefetching helps in Mixture-of-Experts inference, for large models that do not fit in GPU memory. I have also built low-power embedded firmware at a startup.</p>
   <p class="note"><strong>I am applying to Ph.D. programs in Computer Science and Computer Engineering for Fall 2027.</strong></p>
 </section>
 
@@ -131,9 +131,9 @@
   <ul class="tags">
     <li>Systems for ML</li>
     <li>Hardware for ML</li>
-    <li>Efficient training and serving of large models</li>
-    <li>Performance and energy modeling of AI accelerators</li>
-    <li>Sparse models such as Mixture-of-Experts</li>
+    <li>Efficient serving of large models</li>
+    <li>Expert offloading and prefetching in Mixture-of-Experts inference</li>
+    <li>Distributed training and its parallelism strategies</li>
     <li>Operating systems and memory management</li>
     <li>Database storage engines (LSM trees, caching)</li>
   </ul>
@@ -159,10 +159,10 @@
   <h2>Research projects</h2>
 
   <div class="entry">
-    <div class="entry-head"><h3>Mixture-of-Experts in vision models (M.Sc. thesis, in progress)</h3><span class="when">Aug 2026 – present</span></div>
+    <div class="entry-head"><h3>Expert prefetching in offloaded Mixture-of-Experts inference (M.Sc. thesis, in progress)</h3><span class="when">Sep 2026 – present</span></div>
     <div class="meta">BUET, advised by Sukarna Barua</div>
     <ul>
-      <li>Studying the behavior of Mixture-of-Experts vision models to find ways to improve their architecture under limited compute.</li>
+      <li>Studying when expert prefetching helps and when it hurts in offloaded Mixture-of-Experts inference on a discrete GPU, under controlled cache size, link speed, lookahead depth and concurrency.</li>
     </ul>
   </div>
 
