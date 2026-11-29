@@ -134,6 +134,7 @@
     <li>Efficient serving of large models</li>
     <li>Expert offloading and prefetching in Mixture-of-Experts inference</li>
     <li>Distributed training and its parallelism strategies</li>
+    <li>Energy and performance of AI accelerators</li>
     <li>Operating systems and memory management</li>
     <li>Database storage engines (LSM trees, caching)</li>
   </ul>
@@ -168,10 +169,10 @@
 
   <div class="entry">
     <div class="entry-head"><h3>AstraWattch: energy modeling for TPU-class accelerators</h3><span class="when">Mar 2026 – Sep 2026</span></div>
-    <div class="meta">With Prof. Tanvir Ahmed Khan (Columbia University), remote</div>
+    <div class="meta">With Sukarna Barua (BUET) and Prof. Tanvir Ahmed Khan (Columbia University)</div>
     <ul>
-      <li>Modeled the energy use of ML workloads on TPU-class NPUs by combining ASTRA-sim, STAGE (compute requirements of each workload) and ReGate (NPU power gating, MICRO 2025).</li>
-      <li>Found that compute dominates energy use, but on-chip SRAM and off-chip HBM account for a surprisingly large share.</li>
+      <li>Modeled the energy use of distributed ML training under different parallelism strategies on TPU-class NPUs, combining ASTRA-sim, STAGE and ReGate.</li>
+      <li>Found that compute takes the largest share of the energy, and on-chip memory (SRAM) a surprisingly large one.</li>
       <li>Showed that ReGate misses power-gating opportunities in Mixture-of-Experts inference.</li>
     </ul>
   </div>
@@ -201,7 +202,7 @@
   </div>
 
   <div class="entry">
-    <div class="entry-head"><h3>Terraces in species tree inference (B.Sc. thesis)</h3><span class="when">2022 – 2023</span></div>
+    <div class="entry-head"><h3>Terraces in species tree inference (B.Sc. thesis)</h3><span class="when">Jun 2022 – Dec 2023</span></div>
     <div class="meta">BUET, advised by Prof. Md. Shamsuzzoha Bayzid</div>
     <ul>
       <li>Studied terraces: sets of species trees that the gene-tree data cannot tell apart. Ran the experiments and analyses on a very large dataset using an algorithm that avoided heavy computation. Published in <i>BMC Ecology and Evolution</i> (2024) as joint first author.</li>
